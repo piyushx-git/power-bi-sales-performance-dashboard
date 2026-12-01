@@ -6,7 +6,7 @@ This project focuses on analyzing sales performance and business metrics using M
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](Dashboard.png)
+![Sales Performance Dashboard](Sales%20Dashboard.webp)
 
 ## Key Performance Indicators (KPIs)
 
@@ -49,7 +49,7 @@ This project focuses on analyzing sales performance and business metrics using M
 |---|---|
 | `Sales Dashboard Power BI.pbix` | Power BI dashboard project file |
 | `Power BI Sales Dashboard.pdf` | Four-page dashboard report |
-| `Dashboard.png` | Dashboard preview image |
+| `Sales Dashboard.webp` | Dashboard preview image |
 
 ## How to View the Project
 
